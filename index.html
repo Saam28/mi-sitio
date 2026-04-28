@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seguridad básica en Internet</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+    <img src="img/Logo.jpg" alt="Logo ciberpunk del sitio" class="logo-img" />
+      <div>
+        <h1>Seguridad básica en Internet</h1>
+        <p class="subtitle">
+          Recomendaciones prácticas para proteger cuentas, evitar estafas y navegar con más privacidad.
+        </p>
+        <p class="meta">
+          <strong>Estudiante:</strong> Eddy Samuel Hernandez Monserratte
+        </p>
+      </div>
+    </div>
+
+    <nav class="nav container" aria-label="Secciones del sitio">
+      <a href="#presentacion">Presentación</a>
+      <a href="#introduccion">Introducción</a>
+      <a href="#desarrollo">Desarrollo</a>
+      <a href="#casos">Casos prácticos</a>
+      <a href="#conclusiones">Conclusiones</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="presentacion" class="section">
+      <div class="container card">
+        <h2>Sección de Presentación</h2>
+
+        <figure class="figure">
+          <img src="img/seguridad-basica.jpg"
+               alt="Ilustración o composición sobre seguridad digital (escudo, candado o datos)"
+               loading="lazy">
+          <figcaption>
+            Imagen 1: la seguridad en Internet combina hábitos del usuario y herramientas de protección.
+          </figcaption>
+        </figure>
+
+        <p>
+          La seguridad básica en Internet es el conjunto de acciones y cuidados mínimos que ayudan a prevenir accesos no autorizados,
+          robo de información y fraudes. Hoy casi todo se hace en línea: clases, compras, redes sociales, trabajo y trámites. Por eso,
+          entender lo esencial no es opcional: es una habilidad digital necesaria para reducir riesgos sin complicarse.
+        </p>
+      </div>
+    </section>
+
+    <section id="introduccion" class="section">
+      <div class="container card">
+        <h2>Introducción: ¿por qué es importante?</h2>
+
+        <p>
+          Muchos ataques no ocurren por “hackeo avanzado”, sino por errores comunes: contraseñas repetidas, enlaces abiertos sin revisar,
+          permisos excesivos en aplicaciones o uso de Wi‑Fi público sin precauciones. Un atacante busca el camino más fácil, y ese camino
+          suele ser el usuario. La idea de esta página es presentar prácticas básicas, claras y aplicables.
+        </p>
+
+        <p>
+          La seguridad no se trata de vivir con miedo, sino de usar un método. Con medidas simples como contraseñas fuertes, 2FA y
+          verificación de enlaces se puede disminuir mucho el riesgo de perder cuentas o información personal.
+        </p>
+
+        <h3>Objetivos de esta guía</h3>
+        <ul>
+          <li>Entender amenazas comunes: phishing, robo de credenciales y malware.</li>
+          <li>Aprender a reforzar accesos con contraseñas fuertes y autenticación en dos pasos.</li>
+          <li>Evitar errores frecuentes al usar redes Wi‑Fi públicas o equipos compartidos.</li>
+          <li>Aplicar hábitos que mejoren la privacidad y el control de cuentas.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="desarrollo" class="section">
+      <div class="container card">
+        <h2>Desarrollo / Contenido</h2>
+
+        <article>
+          <h3>1) Contraseñas seguras y gestores</h3>
+          <p>
+            Una contraseña es la primera barrera de acceso. El problema aparece cuando se usan claves cortas, fáciles (“123456”, fechas,
+            nombres) o repetidas. Si una plataforma se filtra y la contraseña se reutiliza, el atacante puede probarla en otros servicios.
+            La recomendación más efectiva es usar contraseñas largas y únicas por cuenta, idealmente con ayuda de un gestor de contraseñas.
+          </p>
+
+          <figure class="figure">
+            <img src="img/contrasenas.jpg"
+                 alt="Imagen sobre contraseñas fuertes o un gestor de contraseñas"
+                 loading="lazy">
+            <figcaption>
+              Imagen 2: Un gestor ayuda a crear y guardar contraseñas únicas, reduciendo la reutilización y el error humano.
+            </figcaption>
+          </figure>
+
+          <h4>Buenas prácticas rápidas</h4>
+          <ul>
+            <li>Usar frases largas (14 a 20 caracteres o más).</li>
+            <li>No repetir contraseñas en correo, redes y banca.</li>
+            <li>No guardar claves en notas sin protección.</li>
+            <li>Cambiar la clave si sospechas filtración o acceso extraño.</li>
+          </ul>
+        </article>
+
+        <article>
+          <h3>2) Autenticación en dos pasos (2FA)</h3>
+          <p>
+            La autenticación en dos pasos agrega una segunda comprobación además de la contraseña. Aunque alguien descubra tu clave,
+            todavía necesitaría el segundo factor (por ejemplo, un código temporal en una app). Esto reduce mucho los accesos no autorizados,
+            especialmente en el correo, que suele servir para recuperar otras cuentas.
+          </p>
+
+          <h4>Opciones comunes</h4>
+          <ul>
+            <li><strong>App autenticadora:</strong> códigos temporales (recomendado).</li>
+            <li><strong>Llave física:</strong> alta seguridad si está disponible.</li>
+            <li><strong>SMS:</strong> útil, pero menos seguro que una app autenticadora.</li>
+          </ul>
+        </article>
+
+        <article>
+          <h3>3) Phishing (suplantación) y cómo reconocerlo</h3>
+          <p>
+            El phishing es un engaño para que entregues datos (usuario, contraseña, códigos) o instales algo malicioso. Puede llegar por
+            correo, redes sociales o mensajes. La estrategia típica es crear urgencia (“tu cuenta será bloqueada”) o promesas (“ganaste un bono”).
+            El objetivo final casi siempre es robar credenciales o dinero.
+          </p>
+
+          <h4>Señales de alerta</h4>
+          <ul>
+            <li>Enlaces con dominios raros o con letras cambiadas (parecen reales, pero no lo son).</li>
+            <li>Mensajes con amenazas, urgencia exagerada o premios “demasiado buenos”.</li>
+            <li>Te piden contraseñas o códigos: un servicio serio no lo solicita así.</li>
+            <li>Archivos adjuntos inesperados (especialmente comprimidos o ejecutables).</li>
+          </ul>
+        </article>
+
+        <article>
+          <h3>4) Wi‑Fi pública y dispositivos compartidos</h3>
+          <p>
+            En Wi‑Fi público (cafeterías, centros comerciales) existe más riesgo de redes falsas o de que alguien intente interceptar datos.
+            En equipos compartidos (salas de cómputo o prestados), el peligro suele ser dejar sesiones abiertas, guardar contraseñas o usar
+            navegadores con extensiones desconocidas.
+          </p>
+
+          <figure class="figure">
+            <img src="img/wifi-gratis.jpg"
+                 alt="Imagen relacionada con el uso de Wi‑Fi pública"
+                 loading="lazy">
+            <figcaption>
+              Imagen 3: En redes públicas conviene evitar operaciones sensibles y cerrar sesión al terminar.
+            </figcaption>
+          </figure>
+
+          <h4>Tabla: riesgos y acciones recomendadas</h4>
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Situación</th>
+                <th>Riesgo</th>
+                <th>Qué hacer</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Wi‑Fi público</td>
+                <td>Red falsa / robo de datos</td>
+                <td>Evitar banca, revisar red, cerrar sesión, preferir datos móviles</td>
+              </tr>
+              <tr>
+                <td>Equipo compartido</td>
+                <td>Sesión abierta / claves guardadas</td>
+                <td>Modo incógnito, no guardar contraseñas, cerrar sesión, borrar historial</td>
+              </tr>
+              <tr>
+                <td>Descargas</td>
+                <td>Malware</td>
+                <td>Descargar de fuentes oficiales y mantener sistema actualizado</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article>
+          <h3>Componentes o herramientas útiles</h3>
+          <ul>
+            <li>Gestor de contraseñas (para crear y guardar claves únicas).</li>
+            <li>App de autenticación (2FA).</li>
+            <li>Actualizaciones del sistema y del navegador (corrigen fallas).</li>
+            <li>Antivirus/antimalware (como apoyo, no como “solución mágica”).</li>
+            <li>Copias de seguridad (para recuperarse ante pérdidas o ransomware).</li>
+          </ul>
+        </article>
+
+        <article>
+          <h3>Ventajas y desventajas de aplicar seguridad básica</h3>
+          <ul>
+            <li><strong>Ventajas:</strong> menos fraudes, mayor control de cuentas, mejor privacidad y menor pérdida de información.</li>
+            <li><strong>Desventajas:</strong> requiere disciplina; al inicio toma tiempo configurar 2FA y organizar contraseñas.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="casos" class="section">
+      <div class="container card">
+        <h2>Ejemplos o casos prácticos</h2>
+
+        <article>
+          <h3>Caso 1: “Tu cuenta será bloqueada en 24 horas”</h3>
+          <p>
+            Llega un correo diciendo que tu cuenta será suspendida si no “verificas” tus datos. Incluye un botón para iniciar sesión.
+            Al abrir el enlace, la página se ve parecida a la original, pero el dominio no coincide. Si escribes la contraseña, se la entregas
+            al atacante. Este es un phishing típico: usa urgencia para que no pienses.
+          </p>
+
+          <h4>Qué hacer</h4>
+          <ol>
+            <li>No ingreses desde el enlace del mensaje.</li>
+            <li>Entra escribiendo la URL real manualmente o usando la app oficial.</li>
+            <li>Activa 2FA y revisa sesiones abiertas.</li>
+            <li>Reporta el correo como phishing.</li>
+          </ol>
+        </article>
+
+        <article>
+          <h3>Caso 2: enlace por WhatsApp/Instagram con “premio” o “descuento”</h3>
+          <p>
+            Un contacto (a veces una cuenta robada) envía un enlace a una “oferta” o un “regalo” por tiempo limitado. El sitio solicita
+            datos personales o pide iniciar sesión con Google/Facebook. El objetivo puede ser capturar credenciales o recolectar información
+            para estafas posteriores. En redes sociales, el primer filtro es desconfiar de enlaces inesperados, incluso si vienen de conocidos.
+          </p>
+
+          <figure class="figure">
+            <img src="img/enlaces-falsos.jpg"
+                 alt="Imagen ilustrativa de un mensaje de phishing o enlace sospechoso"
+                 loading="lazy">
+            <figcaption>
+              Imagen 4: Enlaces y mensajes diseñados para parecer legítimos.
+            </figcaption>
+          </figure>
+
+          <h4>Regla práctica</h4>
+          <ul>
+            <li>Si el mensaje te apura o te promete un premio, detente y verifica.</li>
+            <li>Revisa el dominio y busca información oficial antes de hacer clic.</li>
+            <li>No compartas códigos, capturas de verificación ni enlaces de “confirmación”.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="conclusiones" class="section">
+      <div class="container card">
+        <h2>Conclusiones</h2>
+
+        <p>
+          La seguridad básica en Internet se construye con hábitos simples y constantes: usar contraseñas únicas, activar 2FA, pensar antes
+          de abrir enlaces y tener cuidado en Wi‑Fi público. No se necesita ser experto para mejorar la protección; lo importante es aplicar
+          un proceso repetible y mantenerlo.
+        </p>
+
+        <p>
+          En la industria y en la vida diaria, la mayoría de servicios dependen de cuentas digitales. Por eso, proteger el correo y las redes
+          principales, revisar accesos y aprender a identificar el phishing son acciones de alto impacto. La mejor estrategia es combinar
+          herramientas (gestor y 2FA) con verificación (dominios, permisos y sesiones).
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Derechos reservados — Eddy Samuel Hernandez Monserratte — 2026</p>
+    </div>
+  </footer>
+</body>
+</html>

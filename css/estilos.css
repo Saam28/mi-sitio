@@ -1,0 +1,226 @@
+:root{
+  /* Tron / Cyberpunk */
+  --bg: #070a12;
+  --card: #0c1422;
+  --text: #e8f4ff;
+  --muted: #9ab7c8;
+
+  --primary: #00c8ff;     /* cyan neón */
+  --primary-soft: rgba(0, 200, 255, .18);
+  --border: rgba(0, 200, 255, .30);
+
+  --radius: 14px;
+  --shadow: 0 14px 30px rgba(0,0,0,.45);
+  --container: 980px;
+}
+
+*{ box-sizing: border-box; }
+
+html{ scroll-behavior: smooth; }
+
+body{
+  margin: 0;
+  background: radial-gradient(1200px 600px at 20% -10%, rgba(0,200,255,.14), transparent 60%),
+              radial-gradient(900px 500px at 90% 0%, rgba(0,200,255,.10), transparent 55%),
+              var(--bg);
+  color: var(--text);
+  font-family: "Open Sans", Arial, sans-serif;
+  line-height: 1.65;
+}
+
+img{
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container{
+  width: min(100% - 32px, var(--container));
+  margin-inline: auto;
+}
+
+/* Header */
+.site-header{
+  background: linear-gradient(135deg, rgba(0,200,255,.22), rgba(12,20,34,.15));
+  border-bottom: 1px solid var(--border);
+  padding: 18px 0 10px;
+}
+
+.header-content{
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.logo-img{
+  object-fit: cover;
+  width: 92px;
+  height: 92px;
+  flex-shrink: 0;          
+  object-fit: contain;     
+  object-position: center;
+
+  background: rgba(0,0,0,.35);
+  border: 1px solid var(--border);
+  border-radius: 10px;    
+  box-shadow:
+    0 0 0 3px rgba(0,200,255,.08),
+    0 0 18px rgba(0,200,255,.20);
+}
+
+h1, h2, h3, h4{
+  font-family: "Poppins", Arial, sans-serif;
+  margin: 0 0 10px;
+  line-height: 1.2;
+}
+
+h1{
+  letter-spacing: .2px;
+}
+
+.subtitle{
+  margin: 6px 0 6px;
+  color: rgba(232, 244, 255, .92);
+}
+
+.meta{
+  margin: 0;
+  color: rgba(232, 244, 255, .86);
+}
+
+.nav{
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nav a{
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 999px;
+
+  background: rgba(0,0,0,.25);
+  border: 1px solid var(--border);
+}
+
+.nav a:hover{
+  background: var(--primary-soft);
+  box-shadow: 0 0 14px rgba(0,200,255,.18);
+}
+
+.section{
+  padding: 18px 0;
+}
+
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,.02), transparent 70%), var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  border: 1px solid rgba(255,255,255,.06);
+}
+
+.card > h2::after{
+  content: "";
+  display: block;
+  width: 86px;
+  height: 3px;
+  margin-top: 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--primary), rgba(0,200,255,.25));
+  box-shadow: 0 0 16px rgba(0,200,255,.35);
+}
+
+p{ margin: 0 0 12px; }
+
+ul, ol{
+  margin: 0 0 12px;
+  padding-left: 18px;
+}
+
+li{ margin: 6px 0; }
+
+.figure{
+  margin: 12px auto 14px;
+  max-width: 860px;             
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  background: rgba(0,0,0,.25);
+  box-shadow: 0 0 0 3px rgba(0,200,255,.05);
+}
+
+.figure img{
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+}
+
+.figure figcaption{
+  padding: 10px 12px;
+  font-size: .92rem;
+  color: var(--muted);
+  border-top: 1px solid rgba(255,255,255,.06);
+}
+
+.table{
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0 12px;
+  border: 1px solid rgba(0,200,255,.22);
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(0,0,0,.18);
+}
+
+.table th, .table td{
+  text-align: left;
+  padding: 10px 10px;
+  border-bottom: 1px solid rgba(255,255,255,.06);
+  vertical-align: top;
+}
+
+.table th{
+  background: rgba(0,200,255,.10);
+  color: var(--text);
+  font-weight: 700;
+}
+
+.table tr:last-child td{ border-bottom: none; }
+
+.site-footer{
+  border-top: 1px solid var(--border);
+  background: rgba(0,0,0,.35);
+  color: rgba(232, 244, 255, .9);
+  padding: 14px 0;
+  margin-top: 18px;
+}
+
+.site-footer p{
+  margin: 0;
+  text-align: center;
+}
+
+
+@media (max-width: 650px){
+  .header-content{
+    align-items: flex-start;
+  }
+
+  .logo-img{
+    width: 54px;
+    height: 54px;
+  }
+
+  .card{
+    padding: 16px;
+  }
+
+  .figure{
+    max-width: 100%;
+  }
+}
